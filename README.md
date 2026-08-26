@@ -18,7 +18,7 @@ An Android app that demonstrates common implicit intents through a simple card-b
 The main screen lists intent types as cards. Tapping a card passes the intent type to a single reusable detail screen, which then fires the corresponding Android intent (Dial, SMS, Email, Camera, Gallery, Share, or View).
 
 ## Screenshots
-| Main List | Call (Dial) | Send SMS | Send Email |
+| Main List | Call (Dial) | Send Email | Send Text |
 |---|---|---|---|
 | ![Main List](screenshots/main_list.jpeg) | ![Call](screenshots/call_dial.jpeg) | ![SMS](screenshots/send_sms.jpeg) | ![Email](screenshots/send_email.jpeg) |
 
