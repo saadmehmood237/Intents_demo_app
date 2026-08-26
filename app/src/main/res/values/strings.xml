@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Intents Demo</string>
+    <string name="main_heading">Choose an intent</string>
+
+    <string name="title_call">Call (Dial)</string>
+    <string name="title_sms">Send SMS</string>
+    <string name="title_email">Send Email</string>
+    <string name="title_camera">Open Camera</string>
+    <string name="title_gallery">Open Gallery / Pick Image</string>
+    <string name="title_share">Share Text</string>
+    <string name="title_website">Open Website</string>
+    <string name="title_map">Open Map Location</string>
+
+    <string name="desc_call">Enter a phone number below, then open the dialer.</string>
+    <string name="desc_sms">Enter a phone number and message below, then open the SMS app.</string>
+    <string name="desc_email">Enter recipient, subject, and message below, then open your email app.</string>
+    <string name="desc_camera">Opens the device camera to take a photo. Camera permission is requested on Android 6 and above.</string>
+    <string name="desc_gallery">Opens the photo picker so you can choose an image from your gallery.</string>
+    <string name="desc_share">Enter text below, then choose an app from the share sheet.</string>
+    <string name="desc_website">Enter a website URL below, then open it in your browser.</string>
+    <string name="desc_map">Enter coordinates (lat,lng) or a place name below, then open a map app.</string>
+
+    <string name="btn_dial">Dial Number</string>
+    <string name="btn_send_sms">Send SMS</string>
+    <string name="btn_send_email">Send Email</string>
+    <string name="btn_open_camera">Open Camera</string>
+    <string name="btn_pick_image">Pick Image</string>
+    <string name="btn_share_text">Share Text</string>
+    <string name="btn_open_website">Open Website</string>
+    <string name="btn_open_map">Open Map</string>
+
+    <string name="hint_phone">Phone number</string>
+    <string name="hint_message">Message</string>
+    <string name="hint_email">Email address</string>
+    <string name="hint_subject">Subject</string>
+    <string name="hint_email_body">Message body</string>
+    <string name="hint_website">Website URL</string>
+    <string name="hint_location">Location or lat,lng</string>
+    <string name="hint_share_text">Text to share</string>
+
+    <string name="error_phone_required">Please enter a phone number</string>
+    <string name="error_message_required">Please enter a message</string>
+    <string name="error_email_required">Please enter an email address</string>
+    <string name="error_subject_required">Please enter a subject</string>
+    <string name="error_body_required">Please enter a message body</string>
+    <string name="error_url_required">Please enter a website URL</string>
+    <string name="error_location_required">Please enter a location</string>
+    <string name="error_share_text_required">Please enter text to share</string>
+
+    <string name="share_chooser_title">Share via</string>
+    <string name="no_app_found">No app found to handle this action</string>
+    <string name="camera_permission_denied">Camera permission denied</string>
+
+    <string name="cd_icon_call">Call icon</string>
+    <string name="cd_icon_sms">SMS icon</string>
+    <string name="cd_icon_email">Email icon</string>
+    <string name="cd_icon_camera">Camera icon</string>
+    <string name="cd_icon_gallery">Gallery icon</string>
+    <string name="cd_icon_share">Share icon</string>
+    <string name="cd_icon_website">Website icon</string>
+    <string name="cd_icon_map">Map icon</string>
+    <string name="cd_detail_icon">Intent detail icon</string>
+</resources>
